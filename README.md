@@ -13,6 +13,7 @@ Tools used: Power BI Desktop, Power Query (M), DAX
 
 🗂️ Dataset
 
+https://github.com/Deepakverma-713/super-mart-sales-dashboard/blob/main/SuperStore%20Sales%20DataSet.xlsx
 
 🧹 Data Preparation (Power Query)
 
