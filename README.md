@@ -13,18 +13,6 @@ Tools used: Power BI Desktop, Power Query (M), DAX
 
 🗂️ Dataset
 
-Single CSV, one row per order line item:
-Field	Description
-Order ID / Row ID	Unique order and line-item identifiers
-Order Date / Ship Date	When the order was placed and shipped
-Ship Mode	Shipping method (Standard, First, Second Class, etc.)
-Customer ID / Customer Name / Segment	Customer identity and segment
-Country / City / State / Region	Order geography
-Product ID / Category / Sub-Category / Product Name	Product hierarchy
-Sales / Quantity / Profit	Core financial and volume metrics
-Returns	Whether the order was returned
-Payment Mode	How the customer paid
-Full field-level notes: `docs/data-dictionary.md`
 
 🧹 Data Preparation (Power Query)
 
@@ -65,22 +53,24 @@ https://github.com/Deepakverma-713/super-mart-sales-dashboard/blob/main/page-1.p
 
 Page 2 — Sales Forecast (15-Day Forecast)
 Two line charts using Power BI's built-in forecasting analytics (exponential smoothing with confidence interval)
-Sales by State (bar chart) for regional context
+Sales by State (bar chart) for regional context.
+
+https://github.com/Deepakverma-713/super-mart-sales-dashboard/blob/main/page-2.png
 
 🚀 How to Explore This Project
 
 Download `super-mart_sales_dashboard.pbit`
-Open it in Power BI Desktop (free)
-When prompted, point it to the CSV in `data/`
-Explore both report pages and interact with the Region slicer
+Open it in Power BI Desktop (free).
+When prompted, point it to the CSV in `data/`.
+Explore both report pages and interact with the Region slicer.
 
 🔮 Future Enhancements
 
-Convert implicit (auto-sum) aggregations into explicit DAX measures (Total Sales, Profit Margin %, YoY Growth)
-Normalize the flat fact table into a proper star schema (separate Customer, Product, and Geography dimension tables)
-Replace auto date/time tables with one shared, manually-built Date dimension
-Add a Returns Rate KPI and dedicated returns-analysis visual
-Add Profit Margin % as a measure and visual
-Upgrade forecasting to a Python/R model (e.g., Prophet) that accounts for seasonality and promotions
-Add row-level security (RLS) for region-based access control
-Publish to Power BI Service with scheduled data refresh.
+> Convert implicit (auto-sum) aggregations into explicit DAX measures (Total Sales, Profit Margin %, YoY Growth).
+> Normalize the flat fact table into a proper star schema (separate Customer, Product, and Geography dimension tables).
+> Replace auto date/time tables with one shared, manually-built Date dimension.
+> Add a Returns Rate KPI and dedicated returns-analysis visual.
+> Add Profit Margin % as a measure and visual.
+> Upgrade forecasting to a Python/R model (e.g., Prophet) that accounts for seasonality and promotions.
+> Add row-level security (RLS) for region-based access control.
+> Publish to Power BI Service with scheduled data refresh.
