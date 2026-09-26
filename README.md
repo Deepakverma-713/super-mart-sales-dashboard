@@ -2,7 +2,7 @@
 
 An end-to-end Power BI project analyzing retail sales performance for a superstore — from raw CSV to a clean data model to an interactive two-page report with built-in sales forecasting.
 
-📌 Project Summary 
+📌 Project Summary
 
 This project covers the full Power BI workflow:
 Extract & clean order-level retail data using Power Query
